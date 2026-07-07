@@ -1,0 +1,7 @@
+1. 导入需要检测的图片（零件模板保存在extracted_templates中）
+2. 运行preprocess_demo.py，使用命令‘python preprocess_demo.py <输入图片> [输出图片命名]’
+（例如python preprocess_demo.py test_image7.png test_image.png ）转换图片背景，将背景处理为纯白色能大幅提升检测准确率
+3. 将处理后图片重命名为test_image.png待检测
+4. 运行main.py（也可将main.py中主函数里面的use_pyramid=True改为False调用另一组函数——准确率更高但速度较慢）进行零件检测，
+检测结果会按时间保存于当前文件夹中
+
